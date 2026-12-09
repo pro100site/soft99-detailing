@@ -1,0 +1,151 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Soft99 Detailing center — детейлинг и кузовной ремонт в Алматы</title><meta name="description" content="Детейлинг-центр Soft99 на Еспаева, 38/1 в Алматы: полировка, покраска и ремонт вмятин, перетяжка и шумоизоляция салона, компьютерная диагностика, автосигнализации. Официальный представитель Soft99. 4,3 в 2ГИС, ежедневно 09:00–21:00."><meta name="theme-color" content="#08090C"><link rel="canonical" href="https://pro100site.github.io/soft99-detailing/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308090C'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='%237A5CFF' text-anchor='middle'%3E99%3C/text%3E%3C/svg%3E"><meta property="og:type" content="website"><meta property="og:title" content="Soft99 Detailing center — детейлинг и кузовной ремонт в Алматы"><meta property="og:description" content="Детейлинг-центр Soft99 на Еспаева, 38/1 в Алматы: полировка, покраска и ремонт вмятин, перетяжка и шумоизоляция салона, компьютерная диагностика, автосигнализации. Официальный представитель Soft99. 4,3 в 2ГИС, ежедневно 09:00–21:00."><meta property="og:url" content="https://pro100site.github.io/soft99-detailing/"><meta property="og:site_name" content="Soft99 Detailing center"><meta property="og:image" content="https://pro100site.github.io/soft99-detailing/img/og-cover.jpg"><meta property="og:image:width" content="1080"><meta property="og:image:height" content="1080"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+:root{--bg:#08090C;--panel:#0E1016;--ink:#ECECEF;--mut:#9A9AA6;--hair:rgba(255,255,255,.09);
+--acc:#7A5CFF;--porc:#EAE6DC;--r:18px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter Tight",system-ui,-apple-system,sans-serif;
+font-size:16px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Bricolage Grotesque","Inter Tight",sans-serif;margin:0;line-height:1.03;letter-spacing:-.03em;font-weight:700}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.mono{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.top{border-bottom:1px solid var(--hair)}
+.top-in{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-block:9px;flex-wrap:nowrap}
+.top-in .mono{font-size:9px;letter-spacing:.14em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hide-s{display:none}
+@media(min-width:700px){.hide-s{display:inline}}
+.hd{position:sticky;top:0;z-index:60;background:rgba(8,9,12,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:11px}
+.brand{display:flex;align-items:baseline;gap:8px;min-width:0}
+.brand b{font-family:"Bricolage Grotesque";font-size:18px;letter-spacing:.01em}
+.brand span{display:none;font-family:"JetBrains Mono";font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+@media(min-width:560px){.brand span{display:inline}}
+.telpill{font-family:"JetBrains Mono";font-size:11px;letter-spacing:.02em;border:1px solid var(--hair);border-radius:999px;
+padding:9px 11px;white-space:nowrap}
+.hero{padding:26px 0 30px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.04fr .96fr;gap:46px;align-items:center}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:"JetBrains Mono";font-size:9.5px;letter-spacing:.16em;
+text-transform:uppercase;color:#B4A4FF;border:1px solid rgba(122,92,255,.4);border-radius:999px;padding:7px 11px;margin-bottom:16px}
+.eyebrow i{width:5px;height:5px;border-radius:50%;background:var(--acc)}
+h1{font-size:clamp(2.5rem,11.4vw,4.5rem)}
+h1 .dot{color:var(--acc)}
+.lead{margin:16px 0 0;color:#C6C5D0;font-size:clamp(.96rem,3.7vw,1.06rem);max-width:38ch}
+.cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:12px;font-weight:600;
+font-size:.95rem;border:1px solid transparent;padding:0 12px}
+.btn svg{flex:none}
+.btn-a{background:var(--acc);color:#fff}
+.btn-b{background:transparent;border-color:var(--hair);color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.fact{font-family:"JetBrains Mono";font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);
+border:1px solid var(--hair);padding:6px 9px;border-radius:6px}
+.fact b{color:var(--porc);font-weight:500}
+.shot{position:relative;margin:0;border-radius:var(--r);overflow:hidden;background:var(--panel);isolation:isolate}
+.shot img{width:100%;height:auto;object-fit:cover;filter:contrast(1.05) saturate(1.03)}
+.hero .shot img{aspect-ratio:3/4}
+.beam{position:absolute;inset:-20% -45%;pointer-events:none;mix-blend-mode:screen;
+background:linear-gradient(100deg,transparent 36%,rgba(122,92,255,.34) 47%,rgba(255,255,255,.14) 50%,transparent 63%);
+animation:beam 7.5s ease-in-out infinite}
+@keyframes beam{0%,100%{transform:translateX(-52%)}50%{transform:translateX(52%)}}
+@media(prefers-reduced-motion:reduce){.beam{animation:none}}
+.vlab{position:absolute;right:10px;top:16px;writing-mode:vertical-rl;font-family:"JetBrains Mono";font-size:8.5px;
+letter-spacing:.26em;text-transform:uppercase;color:rgba(236,236,239,.72)}
+.stamp{position:absolute;left:11px;bottom:11px;background:rgba(8,9,12,.74);border:1px solid var(--hair);
+backdrop-filter:blur(8px);border-radius:10px;padding:7px 10px;font-family:"JetBrains Mono";font-size:10px;color:var(--porc)}
+.stamp b{display:block;font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);font-weight:400;margin-bottom:2px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--hair);border:1px solid var(--hair);
+border-radius:14px;overflow:hidden;margin-top:24px}
+@media(min-width:760px){.spec{grid-template-columns:repeat(4,1fr)}}
+.spec div{background:#0B0C11;padding:13px 14px}
+.spec b{display:block;font-family:"Bricolage Grotesque";font-size:clamp(1.35rem,5.4vw,1.7rem);line-height:1}
+.spec span{display:block;margin-top:5px;font-family:"JetBrains Mono";font-size:8.5px;letter-spacing:.14em;
+text-transform:uppercase;color:var(--mut)}
+.sec{padding:52px 0;border-top:1px solid var(--hair)}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:22px;flex-wrap:wrap}
+h2{font-size:clamp(1.7rem,6.4vw,2.6rem)}
+.tag{font-family:"JetBrains Mono";font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);
+border:1px solid var(--hair);border-radius:999px;padding:5px 9px;white-space:nowrap}
+.sub{color:var(--mut);max-width:56ch;margin:10px 0 20px;font-size:.95rem}
+.proc{display:grid}
+.pr{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid var(--hair)}
+.pr:first-child{border-top:0;padding-top:4px}
+.pr .n{font-family:"JetBrains Mono";font-size:10px;color:var(--acc);padding-top:4px}
+.pr h3{font-family:"Inter Tight";font-weight:600;font-size:1rem;letter-spacing:0;line-height:1.35}
+.pr p{margin:5px 0 0;color:var(--mut);font-size:.9rem}
+.svc{border-top:1px solid var(--hair)}
+.sv{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:14px 0;border-bottom:1px solid var(--hair);align-items:start}
+@media(min-width:820px){.sv{grid-template-columns:28px minmax(0,1fr) 44%}}
+.sv .idx{font-family:"JetBrains Mono";font-size:9.5px;color:var(--mut);padding-top:5px}
+.sv .t{display:block;font-weight:500;font-size:1rem;line-height:1.35}
+.sv .g{display:block;margin-top:3px;font-family:"JetBrains Mono";font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.sv p{margin:6px 0 0;grid-column:2 / -1;font-size:.88rem;color:var(--mut)}
+@media(min-width:820px){.sv p{grid-column:auto;margin:2px 0 0;padding-top:2px}}
+.gal{display:grid;gap:10px}
+@media(min-width:700px){.gal{grid-template-columns:repeat(3,1fr)}}
+.gal figure{margin:0;position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--panel)}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:9px;bottom:9px;font-family:"JetBrains Mono";font-size:8.5px;letter-spacing:.1em;
+text-transform:uppercase;background:rgba(8,9,12,.72);color:var(--porc);padding:5px 8px;border-radius:6px}
+.about{display:grid;gap:22px}
+@media(min-width:900px){.about{grid-template-columns:.92fr 1.08fr;gap:42px;align-items:start}}
+.about .shot img{aspect-ratio:16/11}
+.facts-list{list-style:none;margin:18px 0 0;padding:0}
+.facts-list li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--hair);font-size:.9rem;color:#C3C2CD}
+.facts-list b{font-family:"JetBrains Mono";font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);padding-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips a{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--hair);border-radius:999px;padding:9px 12px;font-size:.85rem}
+.revs{display:grid;gap:11px}
+@media(min-width:760px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{margin:0;background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:17px}
+.rev p{margin:0;font-size:.93rem;color:#D4D3DC}
+.rev .who{display:block;margin-top:13px;font-family:"JetBrains Mono";font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.src{margin:14px 0 0;font-size:.78rem;color:#6E6E7A}
+.cont{display:grid;gap:14px}
+@media(min-width:900px){.cont{grid-template-columns:.94fr 1.06fr}}
+.card{background:var(--panel);border:1px solid var(--hair);border-radius:16px;padding:18px}
+.row{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:11px 0;border-top:1px solid var(--hair)}
+.row:first-child{border-top:0;padding-top:0}
+.row svg{margin-top:2px;color:var(--acc)}
+.k{display:block;font-family:"JetBrains Mono";font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
+.v{display:block;font-size:.95rem;word-break:break-word;min-width:0}
+.v.big{font-family:"Bricolage Grotesque";font-size:1.35rem;letter-spacing:-.01em}
+.hours{margin-top:6px;border-top:1px solid var(--hair);padding-top:10px}
+.hours div{display:flex;justify-content:space-between;font-size:.88rem;padding:3px 0;color:#C3C2CD}
+.hours span{color:var(--mut)}
+#map{min-height:300px;border-radius:16px;border:1px solid var(--hair);overflow:hidden;background:#0B0C11}
+@media(min-width:900px){#map{min-height:100%}}
+.final{border:1px solid var(--hair);border-radius:20px;padding:32px 20px;text-align:center;overflow:hidden;
+background:radial-gradient(120% 150% at 50% 0%,rgba(122,92,255,.2),transparent 62%),#0C0D13}
+.final h2{font-size:clamp(1.65rem,6.8vw,2.4rem)}
+.final p{color:var(--mut);max-width:44ch;margin:12px auto 20px;font-size:.95rem}
+.final .cta{margin:0 auto}
+.ft{border-top:1px solid var(--hair);padding:24px 0 100px;color:var(--mut);font-size:.8rem}
+.ft .wrap{display:grid;gap:7px}
+@media(min-width:760px){.ft{padding-bottom:24px}}
+.fnt{color:var(--porc);text-decoration:underline;text-underline-offset:3px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr;gap:8px;
+padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:rgba(8,9,12,.93);backdrop-filter:blur(10px);
+border-top:1px solid var(--hair);transform:translateY(115%);transition:transform .28s ease}
+.sticky.on{transform:none}
+@media(min-width:900px){.sticky{display:none}}
+.sticky .btn{min-height:46px;font-size:.9rem}
+.reveal{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:360px){.btn{font-size:.86rem;padding:0 8px}}
+.leaflet-container{background:#0B0C11}
+</style></head><body><div class="top"><div class="wrap top-in"><span class="mono">SOFT99 · Almaty</span><span class="mono hide-s">Официальный представитель Soft99</span><span class="mono">Ежедневно 09:00–21:00</span></div></div><header class="hd"><div class="wrap hd-in"><a class="brand" href="#top"><b>Soft99</b><span>Detailing center</span></a><a class="telpill" href="tel:+77004883443">+7 700 488 34 43</a></div></header><section class="hero" id="top"><div class="wrap"><div class="hero-grid"><div class="hero-l"><span class="eyebrow"><i></i>Детейлинг-центр · Алматы</span><h1>Полировка,<br>покраска,<br>салон<span class="dot">.</span></h1><p class="lead">Официальный представитель Soft99 в Алматы. Кузовной ремонт, тюнинг салона, компьютерная диагностика и сигнализации — на Еспаева, 38/1.</p><div class="cta"><a class="btn btn-a" href="https://wa.me/77004883443" target="_blank" rel="noopener"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4-2.4 12 12 0 0 1-2.5-3.6c-.3-.7-.4-1.3-.3-1.8.1-.5.6-1.3 1-1.5.3-.2.6-.2.8-.2h.6c.2 0 .5.1.7.6l.8 1.9c.1.3 0 .5-.1.7l-.5.6c-.2.2-.3.4-.1.7.6 1 1.3 1.8 2.3 2.4.3.2.5.2.7-.1l.7-.8c.2-.2.4-.3.7-.2l1.9.9c.3.1.5.3.5.5 0 .1 0 .4-.1.6Z"/></svg><span>WhatsApp</span></a><a class="btn btn-b" href="tel:+77004883443"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span>Позвонить</span></a></div><div class="facts"><span class="fact"><b>4,3</b> в 2ГИС</span><span class="fact"><b>8</b> отзывов</span><span class="fact"><b>до 21:00</b> ежедневно</span></div></div><figure class="shot"><img src="img/hero.jpg" width="864" height="1152" alt="Тёмный автомобиль в детейлинг-центре Soft99" fetchpriority="high"><div class="beam"></div><span class="vlab">инспекция ЛКП</span><span class="stamp"><b>Адрес</b>Еспаева, 38/1</span></figure></div><div class="spec"><div><b>4,3</b><span>рейтинг 2ГИС</span></div><div><b>20</b><span>оценок</span></div><div><b>8</b><span>отзывов</span></div><div><b>09–21</b><span>без выходных</span></div></div></div></section><section class="sec"><div class="wrap"><div class="sec-h"><h2>Как проходит работа</h2><span class="tag">01 · порядок</span></div><div class="proc"><div class="pr"><span class="n">01</span><div><h3>Осмотр при свете лампы</h3><p>Смотрим кузов и салон на месте: что полируется, что красится, что ремонтируется.</p></div></div><div class="pr"><span class="n">02</span><div><h3>Согласование объёма и цены</h3><p>Называем стоимость до начала работ. Без сюрпризов в день выдачи.</p></div></div><div class="pr"><span class="n">03</span><div><h3>Работы</h3><p>Полировка, покраска, салон или электрика — по согласованному списку.</p></div></div><div class="pr"><span class="n">04</span><div><h3>Выдача</h3><p>Показываем результат и объясняем, как ухаживать за покрытием дальше.</p></div></div></div></div></section><section class="sec" id="services"><div class="wrap"><div class="sec-h"><h2>Спецификация работ</h2><span class="tag">02 · услуги</span></div><p class="sub">Восемь направлений из карточки 2ГИС. Прайса в справочнике нет — цену называем после осмотра, до начала работ.</p><div class="svc"><div class="sv"><span class="idx">01</span><div><span class="t">Полировка кузова</span><span class="g">Кузов</span></div><p>Убираем паутинку и матовость, возвращаем глубину лака.</p></div><div class="sv"><span class="idx">02</span><div><span class="t">Покраска</span><span class="g">Кузов</span></div><p>Локальная покраска элемента или полная — по объёму.</p></div><div class="sv"><span class="idx">03</span><div><span class="t">Ремонт вмятин</span><span class="g">Кузов</span></div><p>Правим вмятины на кузове перед покраской.</p></div><div class="sv"><span class="idx">04</span><div><span class="t">Перетяжка салона</span><span class="g">Салон</span></div><p>Новая обивка сидений и элементов салона.</p></div><div class="sv"><span class="idx">05</span><div><span class="t">Шумоизоляция салона</span><span class="g">Салон</span></div><p>Тише в салоне на скорости и на неровностях.</p></div><div class="sv"><span class="idx">06</span><div><span class="t">Ремонт салона</span><span class="g">Салон</span></div><p>Восстановление изношенных деталей интерьера.</p></div><div class="sv"><span class="idx">07</span><div><span class="t">Компьютерная диагностика</span><span class="g">Электрика</span></div><p>Читаем ошибки и смотрим, что с электроникой.</p></div><div class="sv"><span class="idx">08</span><div><span class="t">Автосигнализации</span><span class="g">Электрика</span></div><p>Подбор и установка охранных систем.</p></div></div></div></section><section class="sec"><div class="wrap"><div class="sec-h"><h2>Кузов и салон крупно</h2><span class="tag">03 · работы</span></div><div class="gal"><figure><img src="img/polish.jpg" width="1600" height="1000" alt="Полировальная машинка на крыле автомобиля" loading="lazy"><figcaption>Полировка крыла</figcaption></figure><figure><img src="img/interior.jpg" width="1600" height="1000" alt="Кожаное сиденье после химчистки" loading="lazy"><figcaption>Салон: кожа</figcaption></figure><figure><img src="img/beads.jpg" width="1600" height="1000" alt="Капли воды на чёрном капоте после покрытия" loading="lazy"><figcaption>Защита лака</figcaption></figure></div></div></section><section class="sec"><div class="wrap"><div class="sec-h"><h2>Кто работает</h2><span class="tag">04 · центр</span></div><div class="about"><figure class="shot"><img src="img/bay.jpg" width="1280" height="880" alt="Бокс детейлинг-центра с автомобилем под лампами" loading="lazy"></figure><div><p class="sub" style="margin-top:0">Детейлинг-центр на Еспаева, 38/1 в Алабулаке — официальный представитель японской марки Soft99 в Алматы. Работают по кузову, салону и электрике; принимают наличными и переводом через банк.</p><ul class="facts-list"><li><b>Soft99</b><span>Официальный представитель бренда в Алматы — статус в карточке 2ГИС.</span></li><li><b>Кузов</b><span>Полировка, покраска и ремонт вмятин в одном центре.</span></li><li><b>Салон</b><span>Перетяжка, шумоизоляция и ремонт интерьера.</span></li><li><b>Оплата</b><span>Наличный расчёт и оплата через банк.</span></li></ul><div class="chips"><a href="https://instagram.com/soft99_detailing_center" target="_blank" rel="noopener"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="https://2gis.kz/almaty/firm/70000001041032385" target="_blank" rel="noopener">Карточка в 2ГИС</a></div></div></div></div></section><section class="sec"><div class="wrap"><div class="sec-h"><h2>Отзывы из 2ГИС</h2><span class="tag">4,3 · 8 отзывов</span></div><div class="revs"><figure class="rev"><p>«Делал химчистку кожи салона и полировку кузова с нанесением керамического покрытия. Работы выполнили качественно, сделали всё на совесть. Машина засияла на солнце как новая.»</p><figcaption class="who">Арсен · 2ГИС, 2021</figcaption></figure><figure class="rev"><p>«Покрасил машину в круг — очень понравилось. Малярные работы, химчистка, полировка на высшем уровне.»</p><figcaption class="who">Санжар · 2ГИС, 2022</figcaption></figure><figure class="rev"><p>«Оперативно работают, быстро и качественно сшили мне чехлы и заполировали машину. Очень доволен выполненной работой.»</p><figcaption class="who">Гость 2ГИС · 2021</figcaption></figure></div><p class="src">Цитаты с карточки 2ГИС, имена сокращены. Рейтинг и число оценок — на 09.12.2026.</p></div></section><section class="sec" id="contacts"><div class="wrap"><div class="sec-h"><h2>Контакты и адрес</h2><span class="tag">05 · связь</span></div><div class="cont"><div class="card"><div class="row"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><div><span class="k">Адрес</span><span class="v">улица Еспаева, 38/1</span><span class="v">Алатауский район, мкр Акбулак, Алматы 050038</span></div></div><div class="row"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><div><span class="k">Телефон и WhatsApp</span><a class="v big" href="tel:+77004883443">+7 700 488 34 43</a></div></div><div class="row"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.3l3.4 2"/></svg><div><span class="k">Часы</span><span class="v">Ежедневно 09:00–21:00, обед 13:00–14:00</span></div></div><div class="hours"><div><span>Пн–Вс</span><b>09:00–21:00</b></div><div><span>Обед</span><b>13:00–14:00</b></div></div><div class="chips"><a href="https://wa.me/77004883443" target="_blank" rel="noopener"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4-2.4 12 12 0 0 1-2.5-3.6c-.3-.7-.4-1.3-.3-1.8.1-.5.6-1.3 1-1.5.3-.2.6-.2.8-.2h.6c.2 0 .5.1.7.6l.8 1.9c.1.3 0 .5-.1.7l-.5.6c-.2.2-.3.4-.1.7.6 1 1.3 1.8 2.3 2.4.3.2.5.2.7-.1l.7-.8c.2-.2.4-.3.7-.2l1.9.9c.3.1.5.3.5.5 0 .1 0 .4-.1.6Z"/></svg>WhatsApp</a><a href="https://instagram.com/soft99_detailing_center" target="_blank" rel="noopener"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="https://2gis.kz/almaty/firm/70000001041032385" target="_blank" rel="noopener">2ГИС</a></div></div><div id="map"></div></div></div></section><section class="sec"><div class="wrap"><div class="final"><h2>Скажите, что нужно поправить</h2><p>Опишите машину и задачу в WhatsApp — ответим, что реально сделать и сколько это стоит.</p><div class="cta"><a class="btn btn-a" href="https://wa.me/77004883443" target="_blank" rel="noopener"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4-2.4 12 12 0 0 1-2.5-3.6c-.3-.7-.4-1.3-.3-1.8.1-.5.6-1.3 1-1.5.3-.2.6-.2.8-.2h.6c.2 0 .5.1.7.6l.8 1.9c.1.3 0 .5-.1.7l-.5.6c-.2.2-.3.4-.1.7.6 1 1.3 1.8 2.3 2.4.3.2.5.2.7-.1l.7-.8c.2-.2.4-.3.7-.2l1.9.9c.3.1.5.3.5.5 0 .1 0 .4-.1.6Z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-b" href="tel:+77004883443"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span>Позвонить</span></a></div></div></div></section><footer class="ft"><div class="wrap"><div>Soft99 Detailing center · улица Еспаева, 38/1, Алматы · +7 700 488 34 43</div><div>Данные сверены по карточке 2ГИС 09.12.2026. Рейтинг и отзывы — 2ГИС.</div><div><a class="fnt" href="https://fntai.org" target="_blank" rel="noopener">Сайт сделан бесплатно · FNT AI</a></div></div></footer><div class="sticky" id="sticky"><a class="btn btn-a" href="https://wa.me/77004883443" target="_blank" rel="noopener"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4-2.4 12 12 0 0 1-2.5-3.6c-.3-.7-.4-1.3-.3-1.8.1-.5.6-1.3 1-1.5.3-.2.6-.2.8-.2h.6c.2 0 .5.1.7.6l.8 1.9c.1.3 0 .5-.1.7l-.5.6c-.2.2-.3.4-.1.7.6 1 1.3 1.8 2.3 2.4.3.2.5.2.7-.1l.7-.8c.2-.2.4-.3.7-.2l1.9.9c.3.1.5.3.5.5 0 .1 0 .4-.1.6Z"/></svg><span>WhatsApp</span></a><a class="btn btn-b" href="tel:+77004883443"><svg class="i" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span>Позвонить</span></a></div><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+document.documentElement.classList.add("js");
+var bar=document.getElementById("sticky");
+window.addEventListener("scroll",function(){if(bar){bar.classList.toggle("on",window.scrollY>window.innerHeight*0.7);}},{passive:true});
+var items=document.querySelectorAll(".sec,.spec");
+items.forEach(function(el){el.classList.add("reveal");});
+if(window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -6% 0px"});items.forEach(function(el){io.observe(el);});}else{items.forEach(function(el){el.classList.add("in");});}
+setTimeout(function(){items.forEach(function(el){el.classList.add("in");});},1600);
+if(window.L){var lat=43.2489,lon=76.829616;var map=L.map("map",{scrollWheelZoom:false}).setView([lat,lon],16);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"(c) OpenStreetMap"}).addTo(map);
+L.marker([lat,lon]).addTo(map).bindPopup("<b>Soft99 Detailing center</b><br>Еспаева, 38/1");
+setTimeout(function(){map.invalidateSize();},500);}
+</script></body></html>
